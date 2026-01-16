@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d0d0d;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  padding-top: 80px;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+header-img {
+  width: 120px;
+  border-radius: 10px;
+}
+
+#nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #111;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-bottom: 2px solid #00eaff;
+  z-index: 999;
+}
+
+#nav-bar a {
+  color: #00eaff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s
+}
+
+nav-bar a:hover {
+  color: #ff00ff;
+}
+
+iframe {
+  width: 80%;
+  height: 300px;
+  border: 2px solid #00eaff;
+  border-radius: 10px;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+
+#email {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+#submit {
+  padding: 10px;
+  background: #00eaff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3;
+}
+
+#submit:hover {
+  background: #ff00ff;
+}
+
+@media (max-width: 600px) {
+  #nav-bar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+  iframe {
+    width: 95%;
+    height: 200px;
+  }
+  #header-img {
+    width: 90px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d0d0d;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  padding-top: 80px;
+}
+
+/* ===== HEADER ===== */
+#header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ===== LOGO ===== */
+#header-img {
+  width: 120px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00eaff;
+}
+
+/* ===== NAVBAR FIXO ===== */
+#nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #111;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-bottom: 2px solid #00eaff;
+  z-index: 999;
+}
+
+#how-it-works {
+    margin-left: 15px;
+    text-align: center;
+    width: 30%;
+    background: #151515;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #00eaff;
+    box-shadow: 0 0 20px #00eaff55;
+    transition: 0.3s;
+}
+
+#nav-bar a {
+  color: #00eaff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#nav-bar a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* ===== VIDEO ===== */
+iframe {
+  width: 80%;
+  height: 300px;
+  border: 2px solid #00eaff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00eaff;
+}
+
+/* ===== FORM ===== */
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+
+#email {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+#submit {
+  padding: 10px;
+  background: linear-gradient(90deg, #00eaff, #ff00ff);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+  transition: 0.3s;
+  box-shadow: 0 0 15px #00eaff;
+}
+
+#submit:hover {
+  box-shadow: 0 0 25px #ff00ff;
+  transform: scale(1.05);
+}
+
+/* ===== FEATURES SECTION ===== */
+#features {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.feature {
+  margin-left: 15px;
+  width: 90%;
+  max-width: 600px;
+  background: #151515;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #00eaff;
+  box-shadow: 0 0 20px #00eaff55;
+  transition: 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #ff00ff;
+}
+
+/* ===== PRODUCTS SECTION ===== */
+#products {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.product-card {
+  margin-top: 20px;
+  width: 90%;
+  max-width: 600px;
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #ff00ff;
+  box-shadow: 0 0 20px #ff00ff55;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #00eaff;
+}
+
+.product-card .price {
+  font-size: 24px;
+  margin: 10px 0;
+  color: #00eaff;
+}
+
+.product-card button {
+  margin-left: 5px;
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #ff00ff, #00eaff);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+  box-shadow: 0 0 15px #ff00ff;
+  transition: 0.3s;
+}
+
+.product-card button:hover {
+  box-shadow: 0 0 25px #00eaff;
+}
+
+/* ===== PRICING SECTION ===== */
+#pricing {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+
+
+.pack {
+  width: 90%;
+  max-width: 600px;
+  background: #151515;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #00eaff;
+  box-shadow: 0 0 20px #00eaff55;
+  transition: 0.3s;
+}
+
+.pack:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #ff00ff;
+}
+
+.pack .price {
+  font-size: 26px;
+  margin: 10px 0;
+  color: #ff00ff;
+}
+
+.pack button {
+  margin-left: 5px;
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #00eaff, #ff00ff);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+  box-shadow: 0 0 15px #00eaff;
+  transition: 0.3s;
+}
+
+.pack button:hover {
+  box-shadow: 0 0 25px #ff00ff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  background: #111;
+  border-top: 2px solid #0008ff;
+  box-shadow: 0 -5px 20px #00eaff55;
+}
+
+footer a {
+  color: #00eaff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ff00ff;
+}
+
+/* ===== MEDIA QUERY ===== */
+@media (max-width: 800px) {
+  #features,
+  #products,
+  #pricing {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .feature,
+  .product-card,
+  .pack {
+    width: 90%;
+  }
+
+  iframe {
+    width: 95%;
+    height: 200px;
+  }
+}
+
